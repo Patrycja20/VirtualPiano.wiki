@@ -1,10 +1,13 @@
 ## Do zrobienia:
 
-1. Krzyś 
-* nagrać dźwięki pianina :D
+1. Krzych 
+* ~~nagrać dźwięki pianina~~
 * dodać pliki dźwiękowe do tagów <audio>
 2. Patka 
 * ~~zrobić wygląd klawiszy~~ ;)
+
+3. Nieprzydzielone
+* Dodać gh-pages (jako devDependencies) i skrypty do budowy strony na serwer
 
 ## Pomysły odnośnie funkcjonalności
 * dodać przycisk włączający pianino
