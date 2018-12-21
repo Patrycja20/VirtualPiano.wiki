@@ -4,8 +4,7 @@
 * nagrać dźwięki pianina :D
 * dodać plików dźwiękowych do tagów <audio>
 2. Patka 
-* zrobić wygląd klawiszy ;)
-
+~~* zrobić wygląd klawiszy ;)~~
 
 ## Pomysły odnośnie funkcjonalności
 * dodać przycisk włączający pianino
@@ -14,3 +13,4 @@
 * dodać pokrętło, które ściszało by dźwięk
 * dodanie przycisku ze znakiem zapytania w górnym prawy rogu z wyskakująca instrukcją obsługi pianina
 * dodanie możliwości zapisywania dźwięku do odegrania - input z tekstem, po naciśnięciu przycisku play pianino odgrywa melodię z tekstu.
+
