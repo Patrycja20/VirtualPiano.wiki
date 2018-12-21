@@ -2,6 +2,8 @@ Stosujemy oficjalne nazewnictwo dźwięków (podgląd tutaj: [KLIK](https://www.
 
 ![piano image](https://www.thoughtco.com/thmb/Tji7ttC5XrbulictSXG45hiJAv4=/1550x250/filters:fill(auto,1)/Scientific-Pitch-Notation_large-56a72cde3df78cf7729306a2.png)
 
+Stosujemy notację europejską, więc zamiast dźwięku **b** jest dźwięk **h**
+
 Klawiatura umożliwia odegranie poniższych dźwięków
 
 ```
