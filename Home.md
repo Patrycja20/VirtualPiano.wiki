@@ -2,7 +2,7 @@
 
 1. Krzyś 
 * nagrać dźwięki pianina :D
-* dodać plików dźwiękowych do tagów <audio>
+* dodać pliki dźwiękowe do tagów <audio>
 2. Patka 
 * ~~zrobić wygląd klawiszy~~ ;)
 
