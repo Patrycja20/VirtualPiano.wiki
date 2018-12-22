@@ -71,3 +71,5 @@ class Keyboard extends React.Component {
 // ...
 }
 ```
+
+Powstaje jedno pytanie - czy chcemy zatrzymywać dźwięk po puszczeniu klawisza? Na wielu piano-online tak się nie dzieje, dźwięk jest grany do tego czasu, aż sam nie wybrzmi.
