@@ -36,9 +36,10 @@ class Keyboard extends React.Component {
                                         //np. "sounds/piano_mp3/a4.mp3"
     audio.play(); // zaczyna go odgrywać
     this.playingSounds[soundName] = audio; // wrzuca obiekt audio tego dźwięku 
-    // do tablicy pod indeks soundName czyli po naciśnięciu na klawisz z dźwiękiem "a4",
-    //  zostanie stworzony obiekt Audio("sounds/piano_mp3/a4.mp3"),
-    // a następnie zostanie ten obiekt przypisany do tablicy pod indeksem "a4".
+    // do tablicy pod indeks 'soundName' czyli po naciśnięciu na klawisz 
+    // z dźwiękiem "a4", zostanie stworzony obiekt 
+    // Audio("sounds/piano_mp3/a4.mp3"), a następnie zostanie ten obiekt 
+    // przypisany do tablicy pod indeksem "a4".
   };
 
   stop = (event) => {
