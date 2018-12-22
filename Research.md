@@ -7,7 +7,7 @@
 
 
 ## Mały pomysł na to, jak odgrywać dźwięki
-Odgrywanie dźwięków przez znacznika audio ma poważną wadę - opóźnienie. Po kliknięciu przycisku start (albo klawisza, gdy podepniemy onMouseDown, itp) dźwięk jest odgrywany po pewnej malutkiej przerwie. Pianino ma to do siebie, że musi być "responsywne" - naciskasz i gra, od razu, bez nawet najmniejszej przerwy. Na szczęście **jest na to sposób**!. Mianowicie - musimy użyć JavaScriptowego obiektu `Audio`. Po załadowaniu do niego dźwięku, odgrywany jest natychmiastowo. A więc poniżej wszystko to, co wymyśliłem.
+Odgrywanie dźwięków przez znacznik audio ma poważną wadę - opóźnienie. Po kliknięciu na przycisk start (albo na klawisz, gdy podepniemy onMouseDown, itp) dźwięk jest odgrywany po pewnej malutkiej przerwie. Pianino ma to do siebie, że musi być "responsywne" - naciskasz i gra, od razu, bez nawet najmniejszej przerwy. Na szczęście **jest na to sposób**!. Mianowicie - musimy użyć JavaScriptowego obiektu `Audio`. Po załadowaniu do niego dźwięku, odgrywany jest natychmiastowo. A więc poniżej wszystko to, co wymyśliłem.
 
 Przycisk pianina pozostaje bez zmian. Możemy wywalić z niego nawet znacznik `<audio></audio>`
 ```javascript
