@@ -32,26 +32,36 @@ class Keyboard extends React.Component {
   // funkcja play
   play = (event) => {
     const soundName = event.target.id; // pobiera z ID klawisza nazwę dźwięku
-    const audio = new Audio(`${PIANO_SOUNDS}${soundName}.mp3`); // tworzy string np. "sounds/piano_mp3/a4.mp3"
+    const audio = new Audio(`${PIANO_SOUNDS}${soundName}.mp3`); // tworzy string 
+                                        //np. "sounds/piano_mp3/a4.mp3"
     audio.play(); // zaczyna go odgrywać
-    this.playingSounds[soundName] = audio; // wrzuca obiekt audio tego dźwięku do tablicy pod indeks soundName
-    // czyli po naciśnięciu na klawisz z dźwiękiem "a4", zostanie stworzony obiekt Audio("sounds/piano_mp3/a4.mp3"),
+    this.playingSounds[soundName] = audio; // wrzuca obiekt audio tego dźwięku 
+    // do tablicy pod indeks soundName czyli po naciśnięciu na klawisz z dźwiękiem "a4",
+    //  zostanie stworzony obiekt Audio("sounds/piano_mp3/a4.mp3"),
     // a następnie zostanie ten obiekt przypisany do tablicy pod indeksem "a4".
   };
 
   stop = (event) => {
-    const soundName = event.target.id; // pobieramy nazwę klawisza, jak wyżej, w funkcji play
-    const audio = this.playingSounds[soundName] || null; // pobieramy grający dźwięk. Jeżeli nie ma takowego, to wpisujemy null
-    if (audio === null) return; // jeśli nie znaleźliśmy grającego dźwięku, to kończymy funkcję i nic nie robimy
+    // pobieramy nazwę klawisza, jak wyżej, w funkcji play
+    const soundName = event.target.id; 
 
-    // jeśli znaleźliśmy taki dźwięk, to można go wyciszyć. Służy do tego metoda `pause()`, która wstrzymuje granie
-    // oraz właściwość `currentTime`, która resetuje wskaźnik w odtwarzaczu na początek dźwięku (by następnym razem
+    const audio = this.playingSounds[soundName] || null; // pobieramy grający dźwięk. 
+                           // Jeżeli nie ma takowego, to wpisujemy null
+    if (audio === null) return; // jeśli nie znaleźliśmy grającego dźwięku, 
+                           // to kończymy funkcję i nic nie robimy
+
+    // jeśli znaleźliśmy taki dźwięk, to można go wyciszyć. 
+    // Służy do tego metoda `pause()`, która wstrzymuje granie
+    // oraz właściwość `currentTime`, która resetuje wskaźnik w
+    //  odtwarzaczu na początek dźwięku (by następnym razem
     // zagrać od początku.
     setTimeout(() => {
       audio.pause();
       audio.currentTime = 0;
     }, 500);
-    // po co tutaj funkcja `setTimeout`? To takie oszukaństwo, by dźwięk pograł sobie jeszcze pół sekundy, by nie kończył się od razu po puszczeniu klawisza.
+    // po co tutaj funkcja `setTimeout`? To takie oszukaństwo,
+    //  by dźwięk pograł sobie jeszcze pół sekundy, by nie kończył
+    //  się od razu po puszczeniu klawisza.
     // takie szaleństwo jak w chińskich zabaweczkach na odpuście :D
   };
 
