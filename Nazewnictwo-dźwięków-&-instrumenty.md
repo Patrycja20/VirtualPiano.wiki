@@ -48,3 +48,12 @@ e6
 Wyjaśnienie:
 * c5 - dźwięk c w oktawie nr 5
 * cis5 - dźwięk c# w oktawie nr 5
+
+
+# Instrumenty
+* **piano** - dźwięk pianina
+
+
+
+# Informacje o zgrywaniu
+Dźwięki zostały zgrane z instrumentu klawiszowego Roland F-20
