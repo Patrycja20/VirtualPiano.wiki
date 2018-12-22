@@ -20,12 +20,14 @@ Jak widać, dodane zostały eventy `onMouseDown` oraz `onMouseUp`. Dlaczego nie 
 Powstaje zasadnicze pytanie - jak mogą wyglądać funkcje `this.play()` oraz `this.stop()`? Już pokazuję. 
 
 ```javascript
-// ścieżka do plików, jeżeli chcemy zmieniać w przyszłości dźwięki, to można ją przekazywać z propsów
+// ścieżka do plików, jeżeli chcemy zmieniać w przyszłości 
+// dźwięki, to można ją przekazywać z propsów
 const PIANO_SOUNDS = 'sounds/piano_mp3/';
 
 class Keyboard extends React.Component {
 
-  playingSounds = []; // tablica z aktualnie granymi dźwiękami (by móc złapać takowy i go zatrzymać po puszczeniu klawisza)
+  playingSounds = []; // tablica z aktualnie granymi dźwiękami 
+ //(by móc złapać takowy i go zatrzymać po puszczeniu klawisza)
 
   // funkcja play
   play = (event) => {
