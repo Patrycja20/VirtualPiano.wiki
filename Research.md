@@ -50,6 +50,6 @@ class Keyboard extends React.Component {
       audio.currentTime = 0;
     }, 500);
     // po co tutaj funkcja `setTimeout`? To takie oszukaństwo, by dźwięk pograł sobie jeszcze pół sekundy, by nie kończył się od razu po puszczeniu klawisza.
-    // takie szaleństwo jak w chińskich zabaweczkach na odpuście :smile: 
+    // takie szaleństwo jak w chińskich zabaweczkach na odpuście :D
   };
 ```
