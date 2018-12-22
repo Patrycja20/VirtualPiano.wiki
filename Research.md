@@ -19,7 +19,7 @@ Jak widać, dodane zostały eventy `onMouseDown` oraz `onMouseUp`. Dlaczego nie 
 
 Powstaje zasadnicze pytanie - jak mogą wyglądać funkcje `this.play()` oraz `this.stop()`? Już pokazuję. 
 
-```jasvascript
+```javascript
 // ścieżka do plików, jeżeli chcemy zmieniać w przyszłości dźwięki, to można ją przekazywać z propsów
 const PIANO_SOUNDS = 'sounds/piano_mp3/';
 
@@ -52,4 +52,9 @@ class Keyboard extends React.Component {
     // po co tutaj funkcja `setTimeout`? To takie oszukaństwo, by dźwięk pograł sobie jeszcze pół sekundy, by nie kończył się od razu po puszczeniu klawisza.
     // takie szaleństwo jak w chińskich zabaweczkach na odpuście :D
   };
+
+// funkcja render() i dalej cały komponent Keyboard
+// ...
+// ...
+}
 ```
