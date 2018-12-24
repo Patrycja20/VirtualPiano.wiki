@@ -1,10 +1,9 @@
 ## Do zrobienia:
 
 1. Krzych 
-* ~~nagrać dźwięki pianina~~
-* dodać pliki dźwiękowe do tagów <audio>
+* zrobić research do biblioteki http://www.openjs.com/scripts/events/keyboard_shortcuts/ - bądź innego sposobu dodania obsługi klawiszy do pianina
 2. Patka 
-* ~~zrobić wygląd klawiszy~~ ;)
+
 
 3. Nieprzydzielone
 * Dodać gh-pages (jako devDependencies) i skrypty do budowy strony na serwer
