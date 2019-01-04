@@ -52,8 +52,9 @@ Wyjaśnienie:
 
 # Instrumenty
 * **piano** - dźwięk pianina
+* **haro** - dźwięk harfy
 
 
 
 # Informacje o zgrywaniu
-Dźwięki zostały zgrane z instrumentu klawiszowego Roland F-20
+Dźwięki zostały zgrane z instrumentu klawiszowego Roland F-20 za pomocą programu Audacity
