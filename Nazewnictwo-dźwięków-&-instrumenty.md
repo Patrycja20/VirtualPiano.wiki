@@ -52,7 +52,7 @@ Wyjaśnienie:
 
 # Instrumenty
 * **piano** - dźwięk pianina
-* **haro** - dźwięk harfy
+* **harp** - dźwięk harfy
 
 
 
